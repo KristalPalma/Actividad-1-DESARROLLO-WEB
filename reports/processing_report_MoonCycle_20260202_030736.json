@@ -1,0 +1,69 @@
+{
+  "statistics": {
+    "file_path": "C:\\Users\\kris\\Documents\\INGENIERIA\\DESARROLLO\\PDFS\\MoonCycle.pdf",
+    "file_type": "pdf",
+    "processing_start": "2026-02-02T03:07:35.233293",
+    "processing_end": "2026-02-02T03:07:35.374462",
+    "total_documents": 3,
+    "total_chunks": 6,
+    "total_elements": {
+      "headings": 0,
+      "paragraphs": 4,
+      "lists": 0,
+      "tables": 0,
+      "code_blocks": 0,
+      "images": 0,
+      "links": 0,
+      "quotes": 0
+    },
+    "average_chunk_size": 459,
+    "processing_time_seconds": 0.141169
+  },
+  "chunk_statistics": {
+    "total_chunks": 6,
+    "average_size": 459,
+    "min_size": 34,
+    "max_size": 996,
+    "element_distribution": {
+      "paragraph": 6
+    }
+  },
+  "chunks_summary": [
+    {
+      "chunk_id": "C:\\Users\\kris\\Documents\\INGENIERIA\\DESARROLLO\\PDFS\\MoonCycle.pdf_0_0",
+      "preview": "Moon cycle \nMelanie Martínez  \nWhy you always act so serious? \nI said, \"Baby boy, you know I'm on my...",
+      "size": 996,
+      "type": "paragraph"
+    },
+    {
+      "chunk_id": "C:\\Users\\kris\\Documents\\INGENIERIA\\DESARROLLO\\PDFS\\MoonCycle.pdf_0_1",
+      "preview": "Matter fact, right now I could build a pyramid \nYou're messin' with my cycle, that is dangerous \nSki...",
+      "size": 348,
+      "type": "paragraph"
+    },
+    {
+      "chunk_id": "C:\\Users\\kris\\Documents\\INGENIERIA\\DESARROLLO\\PDFS\\MoonCycle.pdf_0_2",
+      "preview": "Moon cycle, baby \nMoon cycle, baby",
+      "size": 34,
+      "type": "paragraph"
+    },
+    {
+      "chunk_id": "C:\\Users\\kris\\Documents\\INGENIERIA\\DESARROLLO\\PDFS\\MoonCycle.pdf_1_0",
+      "preview": "Moon cycle \nMelanie Martínez  \nWhy you always act so serious? \nI said, \"Baby boy, you know I'm on my...",
+      "size": 996,
+      "type": "paragraph"
+    },
+    {
+      "chunk_id": "C:\\Users\\kris\\Documents\\INGENIERIA\\DESARROLLO\\PDFS\\MoonCycle.pdf_1_1",
+      "preview": "Matter fact, right now I could build a pyramid \nYou're messin' with my cycle, that is dangerous \nSki...",
+      "size": 348,
+      "type": "paragraph"
+    },
+    {
+      "chunk_id": "C:\\Users\\kris\\Documents\\INGENIERIA\\DESARROLLO\\PDFS\\MoonCycle.pdf_2_0",
+      "preview": "Moon cycle, baby \nMoon cycle, baby",
+      "size": 34,
+      "type": "paragraph"
+    }
+  ]
+}

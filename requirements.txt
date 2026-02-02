@@ -1,0 +1,31 @@
+# Core LangChain
+langchain
+langchain-core
+langchain-chroma
+langchain-text-splitters
+
+# Embeddings & HuggingFace Integration
+sentence-transformers
+huggingface-hub
+
+# Document Processing
+pymupdf
+mistune
+python-docx
+
+# Vector Database & Embeddings
+chromadb
+
+# Utilities
+python-dotenv
+Pillow
+PyYAML
+pydantic
+pydantic-settings
+
+# Logging & Configuration
+python-logging-loki
+
+# Additional utilities
+numpy
+requests

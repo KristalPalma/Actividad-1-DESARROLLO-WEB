@@ -1,0 +1,52 @@
+{
+  "collection_name": "documents",
+  "export_timestamp": "2026-02-02T03:02:33.663223",
+  "document_count": 9,
+  "documents": [
+    {
+      "id": "2026-02-02/documents\\ejemplo.md_0_0",
+      "content": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-02-02/documents\\ejemplo.md_1_0",
+      "content": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-02-02/documents\\ejemplo.md_2_0",
+      "content": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-02-02/documents\\ejemplo.md_3_0",
+      "content": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-02-02/documents\\ejemplo.md_4_0",
+      "content": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-02-02/documents\\ejemplo.pdf_0_0",
+      "content": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-02-02/documents\\ejemplo.pdf_0_1",
+      "content": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-02-02/documents\\ejemplo.pdf_1_0",
+      "content": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-02-02/documents\\ejemplo.pdf_2_0",
+      "content": "",
+      "metadata": {}
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "statistics": {
+    "file_path": "documents/ejemplo.pdf",
+    "file_type": "pdf",
+    "processing_start": "2026-02-02T02:59:39.126582",
+    "processing_end": "2026-02-02T02:59:39.207166",
+    "total_documents": 3,
+    "total_chunks": 4,
+    "total_elements": {
+      "headings": 0,
+      "paragraphs": 4,
+      "lists": 0,
+      "tables": 0,
+      "code_blocks": 0,
+      "images": 0,
+      "links": 0,
+      "quotes": 0
+    },
+    "average_chunk_size": 750,
+    "processing_time_seconds": 0.080584
+  },
+  "chunk_statistics": {
+    "total_chunks": 4,
+    "average_size": 750,
+    "min_size": 587,
+    "max_size": 914,
+    "element_distribution": {
+      "paragraph": 4
+    }
+  },
+  "chunks_summary": [
+    {
+      "chunk_id": "documents\\ejemplo.pdf_0_0",
+      "preview": "Cake  \nMelanie Martínez  \nYour skin is warm like an oven \nYour kiss is sugary sweet \nYour fingers fe...",
+      "size": 914,
+      "type": "paragraph"
+    },
+    {
+      "chunk_id": "documents\\ejemplo.pdf_0_1",
+      "preview": "If I am just a piece of cake \nI am just a piece of cake (cake) \nThen, you're just a piece of meat \nY...",
+      "size": 587,
+      "type": "paragraph"
+    },
+    {
+      "chunk_id": "documents\\ejemplo.pdf_1_0",
+      "preview": "Cake  \nMelanie Martínez  \nYour skin is warm like an oven \nYour kiss is sugary sweet \nYour fingers fe...",
+      "size": 914,
+      "type": "paragraph"
+    },
+    {
+      "chunk_id": "documents\\ejemplo.pdf_2_0",
+      "preview": "If I am just a piece of cake \nI am just a piece of cake (cake) \nThen, you're just a piece of meat \nY...",
+      "size": 587,
+      "type": "paragraph"
+    }
+  ]
+}
